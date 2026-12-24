@@ -8,14 +8,18 @@ Associate Professor at the Technical University of Cluj-Napoca (UTCN) and Direct
 
 ## Featured projects
 
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **[SuperBoris](https://github.com/sergiudanstan/superboris)** | Multi-agent orchestration with deterministic gates, validated skills, Herdr/Rex transports and auditable execution | [Releases](https://github.com/sergiudanstan/superboris/releases) |
-| **[Omarchy Hardware](https://github.com/sergiudanstan/omarchy-hardware)** | AI-assisted embedded development for Arduino, ESP32, Pico and Raspberry Pi | [Releases](https://github.com/sergiudanstan/omarchy-hardware/releases) |
-| **[Hermes Hardware](https://github.com/sergiudanstan/hermes-hardware)** | Hardware workbench plugin for Hermes Agent | [Releases](https://github.com/sergiudanstan/hermes-hardware/releases) |
-| **[FreeCAD MCP](https://github.com/sergiudanstan/freecad-mcp)** | Agent-assisted parametric CAD, analysis and engineering workflows | [Releases](https://github.com/sergiudanstan/freecad-mcp/releases) |
-| **[DuoPod Cell Pro](https://github.com/sergiudanstan/duopod-cell-pro)** | Interactive digital twin of a parallel-robot carton-transfer cell | [Live demo](https://sergiudanstan.github.io/duopod-cell-pro/) |
-| **[M1 Delta Bowl Cell](https://github.com/sergiudanstan/m1-delta-bowl-cell)** | Manufacturing-cell simulation for engineering education | [Live demo](https://sergiudanstan.github.io/m1-delta-bowl-cell/) |
+Click a visual or project name to explore the repository.
+
+| Preview | Project |
+| :---: | :--- |
+| <a href="https://github.com/sergiudanstan/superboris"><img src="./assets/superboris.svg" width="310" alt="SuperBoris project preview"></a> | **[SuperBoris](https://github.com/sergiudanstan/superboris)**<br>Multi-agent orchestration with deterministic gates, validated skills, Herdr/Rex transports and auditable execution.<br>[Releases](https://github.com/sergiudanstan/superboris/releases) |
+| <a href="https://github.com/sergiudanstan/omarchy-hardware"><img src="https://raw.githubusercontent.com/sergiudanstan/omarchy-hardware/6515fc916b35cfb5a6f2efe95da0e9a0f9550b3e/preview.png" width="310" alt="Omarchy Hardware project preview"></a> | **[Omarchy Hardware](https://github.com/sergiudanstan/omarchy-hardware)**<br>AI-assisted embedded development for Arduino, ESP32, Pico and Raspberry Pi.<br>[Releases](https://github.com/sergiudanstan/omarchy-hardware/releases) |
+| <a href="https://github.com/sergiudanstan/hermes-hardware"><img src="https://raw.githubusercontent.com/sergiudanstan/hermes-hardware/425f6210dc14cabae78f785cb02729d7c2a5c3dc/docs/banner.png" width="310" alt="Hermes Hardware project preview"></a> | **[Hermes Hardware](https://github.com/sergiudanstan/hermes-hardware)**<br>Hardware workbench plugin for Hermes Agent.<br>[Releases](https://github.com/sergiudanstan/hermes-hardware/releases) |
+| <a href="https://github.com/sergiudanstan/freecad-mcp"><img src="./assets/freecad-mcp.svg" width="310" alt="FreeCAD MCP project preview"></a> | **[FreeCAD MCP](https://github.com/sergiudanstan/freecad-mcp)**<br>Agent-assisted parametric CAD, analysis and engineering workflows.<br>[Releases](https://github.com/sergiudanstan/freecad-mcp/releases) |
+| <a href="https://github.com/sergiudanstan/openscad-mcp"><img src="./assets/openscad-mcp.svg" width="310" alt="OpenSCAD MCP project preview"></a> | **[OpenSCAD MCP](https://github.com/sergiudanstan/openscad-mcp)**<br>Agent-assisted parametric modeling, preview and export.<br>[Releases](https://github.com/sergiudanstan/openscad-mcp/releases) |
+| <a href="https://github.com/sergiudanstan/duopod-cell-pro"><img src="./assets/duopod-cell.svg" width="310" alt="DuoPod Cell Pro project preview"></a> | **[DuoPod Cell Pro](https://github.com/sergiudanstan/duopod-cell-pro)**<br>Interactive digital twin of a parallel-robot carton-transfer cell.<br>[Live demo](https://sergiudanstan.github.io/duopod-cell-pro/) |
+
+*Visuals are project artwork and conceptual illustrations, not photographs or evidence of physical validation.*
 
 ## Research and development
 
@@ -25,6 +29,7 @@ Explore interactive engineering demonstrations for assembly, packaging, manufact
 
 | Demonstration | Links |
 | :--- | :--- |
+| M1 Delta Bowl assembly cell | [Source](https://github.com/sergiudanstan/m1-delta-bowl-cell) · [Demo](https://sergiudanstan.github.io/m1-delta-bowl-cell/) |
 | Praline packing cell | [Source](https://github.com/sergiudanstan/praline-cell-pro) · [Demo](https://sergiudanstan.github.io/praline-cell-pro/) |
 | FANUC and UR assembly cell | [Source](https://github.com/sergiudanstan/fanuc-ur-cell) · [Demo](https://sergiudanstan.github.io/fanuc-ur-cell/) |
 | Mini factory and SMT manufacturing | [Mini factory](https://sergiudanstan.github.io/mini-factory-cell/) · [SMT factory](https://sergiudanstan.github.io/smt-factory/) |
