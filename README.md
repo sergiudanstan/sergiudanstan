@@ -1,8 +1,21 @@
-### Sergiu-Dan Stan
+# Sergiu-Dan Stan
 
-Mechatronics engineer. I build industrial robot cells as digital twins that run in the browser, MCP servers that let AI agents drive engineering tools (CAD, EDA, R, MQTT, MATLAB), and small hardware integrations.
+**Mechatronics · Digital twins · Agentic engineering tools**
 
-#### Robot cell digital twins (live in the browser)
+I build industrial robot-cell simulations that run in the browser, MCP servers connecting AI assistants to engineering tools (CAD, EDA, statistics and MQTT), and small hardware integrations.
+
+### Featured projects
+
+| Project | Explore |
+|---|---|
+| **SuperBoris** — graph-based agent orchestration with deterministic gates and auditable execution | [Code](https://github.com/sergiudanstan/superboris) · [Releases](https://github.com/sergiudanstan/superboris/releases) |
+| **FANUC Motion Planner** — interactive educational 6-DOF motion-planning playground | [Code](https://github.com/sergiudanstan/fanuc-motion-planner-web) · [Live demo](https://sergiudanstan.github.io/fanuc-motion-planner-web/) |
+| **OpenSCAD MCP** — parametric CAD preview, measurement and export via local OpenSCAD | [Code](https://github.com/sergiudanstan/openscad-mcp) · [Releases](https://github.com/sergiudanstan/openscad-mcp/releases) |
+| **M1 Delta Bowl Cell** — interactive manufacturing-cell simulation | [Code](https://github.com/sergiudanstan/m1-delta-bowl-cell) · [Live demo](https://sergiudanstan.github.io/m1-delta-bowl-cell/) |
+
+The browser demonstrations are educational simulations, not commissioned production systems or safety-certified controllers.
+
+### Robot cell digital twins (live in the browser)
 
 | Cell | What it shows |
 |---|---|
@@ -28,6 +41,6 @@ Mechatronics engineer. I build industrial robot cells as digital twins that run 
 | [anaf-mcp](https://github.com/sergiudanstan/anaf-mcp) | Romanian public company data (ANAF) and BNR exchange rates |
 | [mqtt-mcp-server](https://github.com/sergiudanstan/mqtt-mcp-server) · [mcp-pdf-to-csv](https://github.com/sergiudanstan/mcp-pdf-to-csv) · [VTOL-mcp-ardupilot](https://github.com/sergiudanstan/VTOL-mcp-ardupilot) | MQTT, PDF tables, ArduPilot SITL |
 
-#### Control and simulation
+### Control and simulation
 
 [TD3-ADRC](https://github.com/sergiudanstan/TD3-ADRC) (RL + ADRC quadrotor attitude control, MATLAB) · [inspect-robots-delta](https://github.com/sergiudanstan/inspect-robots-delta) (simulated delta robot for inspect-robots) · [satellite-mcp-matlab](https://github.com/sergiudanstan/satellite-mcp-matlab) · [furniture-quotation](https://sergiudanstan.github.io/furniture-quotation/) (parametric configurator with PDF quotes)
