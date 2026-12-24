@@ -2,7 +2,7 @@
 
 **Mechatronics · Physical AI · Industrial digital twins · Agentic engineering**
 
-Associate Professor at the Technical University of Cluj-Napoca (UTCN) and Director of the [Advanced Mechatronic Systems Laboratory](https://research.utcluj.ro/tl_files/research/Research%20Domain/Mechanical%20Engineering/AMS_Stan.pdf). I work at the intersection of robotics, embedded systems, AI-assisted engineering and industrial software, connecting research and education with applied engineering through [Primatronic](https://primatronic.eu/).
+Associate Professor at the Technical University of Cluj-Napoca (UTCN) and Director of the [Advanced Mechatronic Systems Laboratory](https://research.utcluj.ro/tl_files/research/Research%20Domain/Mechanical%20Engineering/AMS_Stan.pdf). I work at the intersection of robotics, embedded systems, AI-assisted engineering and industrial software, connecting research, education and applied engineering.
 
 > AI proposes. Engineering tools execute. Tests and measurements verify.
 
@@ -61,4 +61,4 @@ Browser demonstrations are educational or concept simulations, not commissioned 
 
 ## Connect
 
-[UTCN Mechatronics and Machine Dynamics](https://mdm.utcluj.ro/) · [Primatronic](https://primatronic.eu/) · [GitHub repositories](https://github.com/sergiudanstan?tab=repositories)
+[UTCN Mechatronics and Machine Dynamics](https://mdm.utcluj.ro/) · [GitHub repositories](https://github.com/sergiudanstan?tab=repositories)
