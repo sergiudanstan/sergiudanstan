@@ -1,46 +1,64 @@
-# Sergiu-Dan Stan
+# Sergiu-Dan Stan, PhD
 
-**Mechatronics · Digital twins · Agentic engineering tools**
+**Mechatronics · Physical AI · Industrial digital twins · Agentic engineering**
 
-I build industrial robot-cell simulations that run in the browser, MCP servers connecting AI assistants to engineering tools (CAD, EDA, statistics and MQTT), and small hardware integrations.
+Associate Professor at the Technical University of Cluj-Napoca (UTCN) and Director of the [Advanced Mechatronic Systems Laboratory](https://research.utcluj.ro/tl_files/research/Research%20Domain/Mechanical%20Engineering/AMS_Stan.pdf). I work at the intersection of robotics, embedded systems, AI-assisted engineering and industrial software, connecting research and education with applied engineering through [Primatronic](https://primatronic.eu/).
 
-### Featured projects
+> AI proposes. Engineering tools execute. Tests and measurements verify.
 
-| Project | Explore |
-|---|---|
-| **SuperBoris** — graph-based agent orchestration with deterministic gates and auditable execution | [Code](https://github.com/sergiudanstan/superboris) · [Releases](https://github.com/sergiudanstan/superboris/releases) |
-| **FANUC Motion Planner** — interactive educational 6-DOF motion-planning playground | [Code](https://github.com/sergiudanstan/fanuc-motion-planner-web) · [Live demo](https://sergiudanstan.github.io/fanuc-motion-planner-web/) |
-| **OpenSCAD MCP** — parametric CAD preview, measurement and export via local OpenSCAD | [Code](https://github.com/sergiudanstan/openscad-mcp) · [Releases](https://github.com/sergiudanstan/openscad-mcp/releases) |
-| **M1 Delta Bowl Cell** — interactive manufacturing-cell simulation | [Code](https://github.com/sergiudanstan/m1-delta-bowl-cell) · [Live demo](https://sergiudanstan.github.io/m1-delta-bowl-cell/) |
+## Featured projects
 
-The browser demonstrations are educational simulations, not commissioned production systems or safety-certified controllers.
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **[SuperBoris](https://github.com/sergiudanstan/superboris)** | Multi-agent orchestration with deterministic gates, validated skills, Herdr/Rex transports and auditable execution | [Releases](https://github.com/sergiudanstan/superboris/releases) |
+| **[Omarchy Hardware](https://github.com/sergiudanstan/omarchy-hardware)** | AI-assisted embedded development for Arduino, ESP32, Pico and Raspberry Pi | [Releases](https://github.com/sergiudanstan/omarchy-hardware/releases) |
+| **[Hermes Hardware](https://github.com/sergiudanstan/hermes-hardware)** | Hardware workbench plugin for Hermes Agent | [Releases](https://github.com/sergiudanstan/hermes-hardware/releases) |
+| **[FreeCAD MCP](https://github.com/sergiudanstan/freecad-mcp)** | Agent-assisted parametric CAD, analysis and engineering workflows | [Releases](https://github.com/sergiudanstan/freecad-mcp/releases) |
+| **[DuoPod Cell Pro](https://github.com/sergiudanstan/duopod-cell-pro)** | Interactive digital twin of a parallel-robot carton-transfer cell | [Live demo](https://sergiudanstan.github.io/duopod-cell-pro/) |
+| **[M1 Delta Bowl Cell](https://github.com/sergiudanstan/m1-delta-bowl-cell)** | Manufacturing-cell simulation for engineering education | [Live demo](https://sergiudanstan.github.io/m1-delta-bowl-cell/) |
 
-### Robot cell digital twins (live in the browser)
+## Research and development
 
-| Cell | What it shows |
-|---|---|
-| [praline-cell-pro](https://github.com/sergiudanstan/praline-cell-pro) · [live](https://sergiudanstan.github.io/praline-cell-pro/) | Praline packing cell: delta robot and two Epson T3 SCARAs |
-| [duopod-cell-pro](https://github.com/sergiudanstan/duopod-cell-pro) · [live](https://sergiudanstan.github.io/duopod-cell-pro/) | 2-axis parallel robot moving 3 kg cartons: dynamics, motor sizing, PLC ([MuJoCo version](https://github.com/sergiudanstan/duopod-cell-mujoco)) |
-| [fanuc-ur-cell](https://github.com/sergiudanstan/fanuc-ur-cell) · [live](https://sergiudanstan.github.io/fanuc-ur-cell/) | Assembly cell: FANUC LR Mate with line tracking, UR5e cobot, safety scanner |
-| [robot-edu-cell](https://github.com/sergiudanstan/robot-edu-cell) · [live](https://sergiudanstan.github.io/robot-edu-cell/) | FANUC LR Mate 200iD/4S teaching cell: program listing, I/O, joint state |
-| [mini-factory-cell](https://github.com/sergiudanstan/mini-factory-cell) · [live](https://sergiudanstan.github.io/mini-factory-cell/) | Bowl feeders, 8-station dial, delta robot and SCARA |
-| [smt-factory](https://github.com/sergiudanstan/smt-factory) · [live](https://sergiudanstan.github.io/smt-factory/) | SMT line and two-line factory plant |
-| [ur-scara-cell-webots](https://github.com/sergiudanstan/ur-scara-cell-webots) · [live](https://sergiudanstan.github.io/ur-scara-cell-webots/) | UR5e + Epson T6 kitting cell in Webots, with e-stop, door interlock and SSM |
-| [activask-twin](https://github.com/sergiudanstan/activask-twin) · [live](https://sergiudanstan.github.io/activask-twin/) | Twin of the ActivAsk paper (Robotics 15(8):154) |
-| [oip-cells](https://github.com/sergiudanstan/oip-cells) · [live](https://sergiudanstan.github.io/oip-cells/) | Delta, dual-SCARA and DuoPod cells in Open Industry Project: IEC 61131-3 PLC programs with headless project tests |
+### Industrial robotics and digital twins
 
-#### MCP servers
+Explore interactive engineering demonstrations for assembly, packaging, manufacturing and logistics.
 
-| Server | For |
-|---|---|
-| [freecad-mcp](https://github.com/sergiudanstan/freecad-mcp) | FreeCAD: 165 tools for sketching, part design, FEM and BIM |
-| [openscad-mcp](https://github.com/sergiudanstan/openscad-mcp) | OpenSCAD: model, preview, measure, analyse and export |
-| [easyeda-local-mcp](https://github.com/sergiudanstan/easyeda-local-mcp) | EasyEDA Pro / JLCEDA Pro desktop |
-| [omarchy-hardware](https://github.com/sergiudanstan/omarchy-hardware) | Arduino, ESP32, Pico and Raspberry Pi GPIO |
-| [r-mcp](https://github.com/sergiudanstan/r-mcp) | R statistics and plots via Rscript |
-| [anaf-mcp](https://github.com/sergiudanstan/anaf-mcp) | Romanian public company data (ANAF) and BNR exchange rates |
-| [mqtt-mcp-server](https://github.com/sergiudanstan/mqtt-mcp-server) · [mcp-pdf-to-csv](https://github.com/sergiudanstan/mcp-pdf-to-csv) · [VTOL-mcp-ardupilot](https://github.com/sergiudanstan/VTOL-mcp-ardupilot) | MQTT, PDF tables, ArduPilot SITL |
+| Demonstration | Links |
+| :--- | :--- |
+| Praline packing cell | [Source](https://github.com/sergiudanstan/praline-cell-pro) · [Demo](https://sergiudanstan.github.io/praline-cell-pro/) |
+| FANUC and UR assembly cell | [Source](https://github.com/sergiudanstan/fanuc-ur-cell) · [Demo](https://sergiudanstan.github.io/fanuc-ur-cell/) |
+| Mini factory and SMT manufacturing | [Mini factory](https://sergiudanstan.github.io/mini-factory-cell/) · [SMT factory](https://sergiudanstan.github.io/smt-factory/) |
+| Webots cell simulations | [UR/SCARA](https://github.com/sergiudanstan/ur-scara-cell-webots) · [Dual SCARA](https://github.com/sergiudanstan/dual-scara-cell-webots) · [Three-robot cell](https://github.com/sergiudanstan/scara-delta-ur-cell-webots) |
+| FANUC motion-planning playground | [Source](https://github.com/sergiudanstan/fanuc-motion-planner-web) · [Demo](https://sergiudanstan.github.io/fanuc-motion-planner-web/) |
+| Open Industry Project | [Source](https://github.com/sergiudanstan/oip-cells) · [Demo](https://sergiudanstan.github.io/oip-cells/) |
+| Applied process prototypes | [RFID linen logistics](https://sergiudanstan.github.io/hospital-linen-simulator/) · [Oil filtration concept](https://sergiudanstan.github.io/oil-filtration-twin/) |
 
-### Control and simulation
+### AI tools for engineering
 
-[TD3-ADRC](https://github.com/sergiudanstan/TD3-ADRC) (RL + ADRC quadrotor attitude control, MATLAB) · [inspect-robots-delta](https://github.com/sergiudanstan/inspect-robots-delta) (simulated delta robot for inspect-robots) · [satellite-mcp-matlab](https://github.com/sergiudanstan/satellite-mcp-matlab) · [furniture-quotation](https://sergiudanstan.github.io/furniture-quotation/) (parametric configurator with PDF quotes)
+| Area | Public tools |
+| :--- | :--- |
+| Agent orchestration | [SuperBoris](https://github.com/sergiudanstan/superboris) |
+| Mechanical CAD and EDA | [FreeCAD MCP](https://github.com/sergiudanstan/freecad-mcp) · [OpenSCAD MCP](https://github.com/sergiudanstan/openscad-mcp) · [EasyEDA Local MCP](https://github.com/sergiudanstan/easyeda-local-mcp) |
+| Embedded systems | [Omarchy Hardware](https://github.com/sergiudanstan/omarchy-hardware) · [Hermes Hardware](https://github.com/sergiudanstan/hermes-hardware) |
+| Industrial data and analytics | [MQTT MCP](https://github.com/sergiudanstan/mqtt-mcp-server) · [R MCP](https://github.com/sergiudanstan/r-mcp) · [ANAF MCP](https://github.com/sergiudanstan/anaf-mcp) |
+
+### Engineering education
+
+- Mechatronic system design, robotics and industrial automation.
+- Browser-based simulations, virtual labs and reproducible experiments.
+- Practical AI-assisted CAD, electronics and software development.
+
+[Robot education cell](https://sergiudanstan.github.io/robot-edu-cell/) · [MPS distributing station](https://sergiudanstan.github.io/mps-distributing-station/) · [Public repositories](https://github.com/sergiudanstan?tab=repositories)
+
+## Engineering principles
+
+- Prefer reproducible tests, explicit assumptions and documented interfaces.
+- Keep device access and actuation under explicit control; distinguish simulation from physical validation.
+- Make AI assistance auditable and keep deterministic checks in the execution path.
+- Publish clear documentation, versioned releases and limitations where applicable.
+
+Browser demonstrations are educational or concept simulations, not commissioned production systems or safety-certified controllers. Individual repositories document their own validation status and dependencies.
+
+## Connect
+
+[UTCN Mechatronics and Machine Dynamics](https://mdm.utcluj.ro/) · [Primatronic](https://primatronic.eu/) · [GitHub repositories](https://github.com/sergiudanstan?tab=repositories)
